@@ -135,3 +135,6 @@ a { color: var(--accent); }
 .note li { margin-bottom: 6px; }
 
 .avviso { font-size: .85rem; color: var(--muted); background: var(--accent-soft); padding: 6px 12px; border-radius: 8px; margin: 0 0 12px; }
+
+.modifica { font-size: .85rem; margin-top: 8px; }
+.modifica a { color: var(--muted); }

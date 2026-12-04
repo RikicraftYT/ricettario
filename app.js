@@ -133,6 +133,7 @@ function vistaRicetta(id) {
       ${r.note.length ? `<aside class="note"><strong>Note</strong>${r.note.map((b) => b.tipo === "lista" ? `<ul>${b.voci.map((v) => `<li>${inline(v)}</li>`).join("")}</ul>` : `<p>${inline(b.testo)}</p>`).join("")}</aside>` : ""}
       ${r.varianti?.length ? `<section class="varianti"><h3>Varianti</h3><ul>${r.varianti.map((v) => `<li>${inline(v)}</li>`).join("")}</ul></section>` : ""}
       ${r.fonti?.length ? `<p class="fonte">Fonti: ${r.fonti.map((x) => `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.titolo || x.url)}</a>`).join(" · ")}</p>` : ""}
+      <p class="modifica"><a href="https://github.com/${REPO}/edit/${BRANCH}/ricette/${encodeURIComponent(r.id)}.md" rel="noopener" target="_blank">✏️ Modifica questa ricetta su GitHub</a></p>
     </article>
   `;
 

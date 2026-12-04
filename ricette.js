@@ -1,5 +1,9 @@
 "use strict";
 
+// Repository GitHub del sito: serve per l'elenco automatico e per il link "Modifica"
+const REPO = "RikicraftYT/ricettario";
+const BRANCH = "main";
+
 // Carica le ricette dai file Markdown elencati in ricette/indice.json
 // e le trasforma in oggetti usati da app.js.
 
@@ -171,8 +175,31 @@ function parseRicetta(id, testo) {
   };
 }
 
+// Elenco dei file .md nella cartella ricette/.
+// Sul sito pubblicato lo chiede a GitHub, così basta aggiungere un file
+// per far comparire la ricetta. In locale, o se GitHub non risponde,
+// usa l'ultimo elenco ricevuto o ricette/indice.json.
+async function elencoFile() {
+  const CHIAVE = "ricettario-elenco";
+  if (location.hostname.endsWith("github.io")) {
+    try {
+      const res = await fetch(`https://api.github.com/repos/${REPO}/contents/ricette?ref=${BRANCH}`);
+      if (!res.ok) throw new Error(res.status);
+      const elenco = (await res.json()).filter((f) => f.type === "file" && f.name.endsWith(".md")).map((f) => f.name);
+      try { localStorage.setItem(CHIAVE, JSON.stringify(elenco)); } catch {}
+      return elenco;
+    } catch {
+      try {
+        const salvato = JSON.parse(localStorage.getItem(CHIAVE));
+        if (Array.isArray(salvato)) return salvato;
+      } catch {}
+    }
+  }
+  return fetch("ricette/indice.json", { cache: "no-cache" }).then((r) => r.json());
+}
+
 async function caricaRicette() {
-  const elenco = await fetch("ricette/indice.json", { cache: "no-cache" }).then((r) => r.json());
+  const elenco = await elencoFile();
   const ricette = await Promise.all(
     elenco.map(async (file) => {
       try {
