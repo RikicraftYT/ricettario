@@ -1,5 +1,5 @@
 ---
-titolo: Cioccolata calda densa e cremosa
+titolo: Cioccolata calda
 categoria: Bevande
 tag: cioccolata calda, cioccolato fondente, cacao, inverno, veloce
 porzioni: 2 (1 tazza a testa)
