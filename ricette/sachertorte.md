@@ -12,7 +12,7 @@ difficolta: Media
 
 ### Per la torta
 
-- 75 g di cioccolato fondente al 60%
+- 75 g di cioccolato fondente al 70%
 - 3 tuorli (circa 60 g)
 - 3 albumi (circa 90 g)
 - 65 g di burro morbido
@@ -28,8 +28,8 @@ difficolta: Media
 
 ### Per la glassa (ganache)
 
-- 185 g di cioccolato fondente al 60%
-- 125 g di panna fresca liquida (meglio se al 30–35% di grassi)
+- 185 g di cioccolato fondente al 90%
+- 150–180 g di panna fresca liquida (meglio se al 30–35% di grassi)
 
 ### Per servire (facoltativo)
 
@@ -53,8 +53,8 @@ difficolta: Media
 
 ### Glassa
 
-1. Portate la panna quasi a bollore, spegnete e unite il cioccolato tritato.
-2. Mescolate con una frusta fino a ottenere una crema omogenea.
+1. Portate quasi a bollore 150 g di panna, spegnete e unite il cioccolato tritato.
+2. Mescolate con una frusta fino a ottenere una crema omogenea. Se è troppo densa per colare, aggiungete la panna restante calda, un cucchiaio alla volta.
 3. Versate la ganache in una ciotola e usatela a circa 40 °C, così resta liscia e lucida.
 4. Glassate superficie e bordi con una spatola, battendo delicatamente la gratella sul piano per lisciare.
 5. Fate rassodare in frigo (circa 4 °C) per circa 20 minuti, poi trasferite su un piatto da portata.
@@ -62,7 +62,9 @@ difficolta: Media
 
 ## Note
 
-- **Cioccolato:** usate il 60% di cacao; con percentuali più alte la torta viene più asciutta. Nella ganache, con un cioccolato più ricco di cacao aumentate la panna, con uno meno ricco diminuitela.
+- **Cioccolato:** questa versione usa il 70% nella torta e il 90% nella ganache, per un gusto più intenso e meno dolce (la ricetta originale usa il 60% per entrambe).
+- **Torta al 70%:** viene un po' più asciutta che con il 60%. Per compensare, mettete una ciotola d'acqua nel forno e abbondate con la confettura nella farcitura.
+- **Ganache al 90%:** ha più cacao e meno zucchero, quindi assorbe più panna e rapprende di più; per questo la panna passa da 125 g a 150–180 g. È piuttosto amara: se la volete più morbida di gusto, aggiungete 1 cucchiaio di miele o di sciroppo di glucosio alla panna calda.
 - **Forno:** meglio statico, il ventilato asciuga la torta. Per più umidità mettete una ciotola d'acqua sul fondo del forno.
 - **Forno ventilato:** abbassate la temperatura di 10–20 °C e cuocete qualche minuto in meno, controllando con lo stecchino. Se la superficie scurisce troppo, copritela con alluminio.
 - **Umidità:** più confettura nella farcitura dà una torta più umida; solo un velo la rende più asciutta.
