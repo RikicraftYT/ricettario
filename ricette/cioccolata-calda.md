@@ -11,11 +11,11 @@ difficolta: Facile
 
 ### Per la cioccolata
 
-- 500 ml di latte intero
-- 120 g di cioccolato fondente (60–70%) tritato
-- 20 g di cacao amaro in polvere
-- 20 g di amido di mais (maizena) o fecola di patate
-- 20–40 g di zucchero semolato (secondo il gusto e l'amarezza del cioccolato)
+- 400 g di latte intero
+- 50 g di cioccolato fondente (70%)
+- 2 chucchiai di cacao amaro in polvere
+- 2 chucchiai di amido di mais
+- 2 chucchiai di zucchero semolato
 
 ### Per guarnire (facoltativo)
 
