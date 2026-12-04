@@ -1,5 +1,5 @@
 ---
-titolo: Red Velvet Cake (Torta Red Velvet)
+titolo: Red Velvet Cake
 categoria: Dolci
 tag: red velvet, torta di compleanno, cucina americana, torta farcita
 porzioni: 8 (stampo con base da 16 cm, alto 10 cm)
