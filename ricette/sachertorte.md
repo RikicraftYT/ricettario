@@ -1,5 +1,5 @@
 ---
-titolo: Sachertorte (Ernst Knam)
+titolo: Sachertorte
 categoria: Dolci
 tag: sacher, cioccolato, torta austriaca, ganache, confettura di albicocche
 porzioni: 8 (stampo da 18 cm)
