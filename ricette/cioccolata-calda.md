@@ -42,7 +42,6 @@ difficolta: Facile
 
 - **Grumi:** stemperate le polveri con poco latte **freddo** prima di aggiungere il resto; se restano grumi, passate la cioccolata con una frusta energica o un colino.
 - **Densità:** l'amido addensa soprattutto vicino al bollore; più la lasciate sobbollire (mescolando), più diventa densa. Se è troppo densa, aggiungete un goccio di latte.
-- **Dolcezza:** con un cioccolato al 70% tenetevi verso i 40 g di zucchero, con un 60% bastano 20–30 g.
 - **Fuoco:** sempre basso, il latte con l'amido si attacca facilmente al fondo.
 - **Conservazione:** è più buona appena fatta. Gli avanzi si tengono in frigo 1 giorno e si riscaldano a fuoco dolce con un po' di latte.
 
